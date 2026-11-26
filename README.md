@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/zhabibi-z/t2dm-persistence-rwe/actions/workflows/ci.yml/badge.svg)](https://github.com/zhabibi-z/t2dm-persistence-rwe/actions/workflows/ci.yml)
 
-**Investigator:** Zia Habibi  
+**Investigator:** Ziauddin Habibi  
 **Version:** v2.0 (30,000 patients)  
 **Status:** Active — synthetic data validation  
 **Data:** 30,000 synthetic patients, OMOP CDM v5.4 (no real PHI)  
